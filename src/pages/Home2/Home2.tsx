@@ -24,8 +24,7 @@ const Home2 = () => {
   const endDateInDateFormat = new Date(endDate);
   const endDateMs = endDateInDateFormat.getTime();
 
-  let targetDate;
-  startDateMs > nowMs ? targetDate = startDateMs : targetDate = endDateMs;
+  const targetDate = startDateMs > nowMs ? startDateMs : endDateMs;
 
   // Promotion ends in 3 days from now
   // const THREE_DAYS_IN_MS = 3 * 24 * 60 * 60 * 1000;

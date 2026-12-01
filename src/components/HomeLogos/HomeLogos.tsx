@@ -37,15 +37,17 @@ const HomeLogos = ({ logos }: Props) => {
       </div>
       <div className='slider-icon-container'>
         <button className='slider-icon left' onClick={() => {
-          elementRef.current ?
-            handleHorizantalScroll(elementRef.current, 25, 100, -10) : null;
+          if (elementRef.current) {
+            handleHorizantalScroll(elementRef.current, 25, 100, -10);
+          }
         }} disabled={arrowDisable}>
           <img src={arrowPrev} alt='Previous icon' />
         </button>
         <button className='slider-icon right'>
           <img src={arrowNext} alt='Next icon' onClick={() => {
-            elementRef.current ?
-              handleHorizantalScroll(elementRef.current, 25, 100, 10) : null;
+            if (elementRef.current) {
+              handleHorizantalScroll(elementRef.current, 25, 100, 10);
+            }
           }} />
         </button>
       </div>
